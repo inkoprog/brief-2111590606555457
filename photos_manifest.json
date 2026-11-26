@@ -1,0 +1,44 @@
+{
+  "photos": [
+    {
+      "file": "stoyka_administratora_v_pomeschenii_avtoservisa_s_klientskoy.jpg",
+      "description": "Стойка администратора в помещении автосервиса с клиентской зоной."
+    },
+    {
+      "file": "oborudovanie_dlya_regulirovki_shod_razvala_koles_v_avtoservi.jpg",
+      "description": "Оборудование для регулировки сход-развала колес в автосервисе."
+    },
+    {
+      "file": "svetloe_rabochee_mesto_mastera_priemschika_v_avtoservise_s_k.jpg",
+      "description": "Светлое рабочее место мастера-приемщика в автосервисе с компьютерами и стульями."
+    },
+    {
+      "file": "prostornoe_svetloe_pomeschenie_avtoservisa_s_avtomobilnym_po.jpg",
+      "description": "Просторное светлое помещение автосервиса с автомобильным подъемником."
+    },
+    {
+      "file": "vnutrennee_pomeschenie_avtoservisa_s_oborudovaniem_dlya_shod.jpg",
+      "description": "Внутреннее помещение автосервиса с оборудованием для сход-развала и автомобилем."
+    },
+    {
+      "file": "nabor_instrumentov_i_avtomobil_v_avtomasterskoy.jpg",
+      "description": "Набор инструментов и автомобиль в автомастерской."
+    },
+    {
+      "file": "zelenyy_avtomobil_s_otkrytym_kapotom_na_podemnike_v_avtoserv.jpg",
+      "description": "Зеленый автомобиль с открытым капотом на подъемнике в автосервисе."
+    },
+    {
+      "file": "razobrannaya_avtomobilnaya_korobka_peredach_na_verstake_v_re.jpg",
+      "description": "Разобранная автомобильная коробка передач на верстаке в ремонтной мастерской."
+    },
+    {
+      "file": "chernyy_avtomobil_na_podemnike_v_avtoservise_pri_remonte.jpg",
+      "description": "Черный автомобиль на подъемнике в автосервисе при ремонте."
+    },
+    {
+      "file": "vhodnaya_dver_ofisa_priema_avtomobiley_na_remont_s_grafikom_.jpg",
+      "description": "Входная дверь офиса приема автомобилей на ремонт с графиком работы."
+    }
+  ]
+}
